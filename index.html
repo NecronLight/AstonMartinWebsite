@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aston Martin Vantage - Showroom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+        <h1 class="glitch" data-text="Aston Martin Vantage">Aston Martin Vantage</h1>
+        <p>Scroll to discover</p>
+    </div>
+
+    <div class="scroll-indicator scroll-indicator--fixed" aria-hidden="true">
+        <span class="scroll-indicator__arrow"></span>
+    </div>
+
+    <div class="scroll-gallery">
+        <!-- Block 1 -->
+        <div class="content-block">
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="./photos/vantage1.jpg" alt="Vantage exterior front"></div>
+                <div class="gallery-item"><img src="./photos/vantage2.jpg" alt="Vantage exterior rear"></div>
+                <div class="gallery-item"><img src="./photos/vantage3.jpg" alt="Vantage exterior profile"></div>
+                <div class="gallery-item"><img src="./photos/vantage4.jpg" alt="Vantage exterior detail"></div>
+            </div>
+            <div class="specs-text">
+                <h3>Iconic Exterior Design</h3>
+                <p>As eye-catching as it is iconic. A truly thrilling Aston Martin sports car. The most powerful Vantage in the hallowed nameplate’s history. Authentic. Uncorrupted. A timeless design refocused through a contemporary lens. A celebration of pure performance.</p>
+            </div>
+        </div>
+
+        <!-- Block 2 -->
+        <div class="content-block reverse">
+            <div class="gallery-item"><img src="./photos/vantageengine2.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>4.0L Twin-Turbo V8 Engine</h3>
+                <p>The most emphatic leap in power in over 70 years of Vantage. At its heart, a reworked, hand-built twin-turbo 4.0-litre V8. Sharper. More visceral. More vocal. An engine hand-built in aluminium. 32 valves with a closed-deck block that multiplies strength and rigidity. Eviscerating unnecessary weight. Hot ‘V’ configuration provides a compact engine package utilising close-coupled, high flow, twin-scroll turbos. Crowned with zirconium alloy cylinder heads. Surging with power. Spinning to a spine-tingling 7,000rpm.</p>
+            </div>
+        </div>
+
+        <!-- Block 3 -->
+        <div class="content-block">
+            <div class="gallery-item"><img src="./photos/vantage5.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>0-60 mph in 3.5 Seconds</h3>
+                <p>The Vantage rockets from 0-60 mph in just 3.5 seconds, showcasing extraordinary acceleration. Advanced traction control and launch control systems ensure optimal power transfer to the rear wheels for blistering performance.</p>
+            </div>
+        </div>
+
+        <!-- Block 4 -->
+        <div class="content-block reverse">
+            <div class="gallery-item"><img src="./photos/vantage6.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>195 mph Top Speed</h3>
+                <p>With a maximum velocity of 195 mph (314 km/h), the Vantage delivers exhilarating high-speed capability. Aerodynamic refinements and active rear spoiler ensure stability and downforce at any speed.</p>
+            </div>
+        </div>
+
+        <!-- Block 5 -->
+        <div class="content-block">
+            <div class="gallery-item"><img src="./photos/vantageinterior.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>Luxurious Interior</h3>
+                <p>An all-new interior to match the performance of an all-new Vantage. Brushed with flawless lines, exquisite materials, state-of-the-art connected technology, and a seamless fusion of digital and analogue. Merging super modernity with an echo of heritage. Cutting edge technology with effortless useability. Tactile mechanical switchgear combined with the latest evolution of Pure Black technology touchscreens.</p>
+            </div>
+        </div>
+
+        <!-- Block 6 -->
+        <div class="content-block reverse">
+            <div class="gallery-item"><img src="./photos/vantage8.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>8-Speed Automatic Transmission</h3>
+                <p>ZF 8-speed automatic transmission with paddle shifters delivers lightning-fast gear changes. Sport and Track modes adapt shift patterns for maximum performance, while manual control provides ultimate driver engagement.</p>
+            </div>
+        </div>
+
+        <!-- Block 7 -->
+        <div class="content-block">
+            <div class="gallery-item"><img src="./photos/vantage7.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>Higher perfomance. Greater Cooling</h3>
+                <p>The seismic uplift in power and torque also increases the thermal load, demanding a complete redesign of Vantage’s cooling system. Tripling the number of radiators and adding two auxiliary coolers on the centre-mounted radiator. A 56% increase in thermal apertures. A larger air-gulping recontoured grille. A splitter feeding enhanced airflow into more capacious front apertures. Without impacting on aerodynamic balance or downforce.</p>
+            </div>
+        </div>
+
+        <!-- Block 8 -->
+        <div class="content-block reverse">
+            <div class="gallery-item"><img src="./photos/vantage9.jpg" alt="Vantage"></div>
+            <div class="specs-text">
+                <h3>Carbon Ceramic Brakes</h3>
+                <p>Optional carbon ceramic matrix brakes provide exceptional stopping power with fade resistance. Six-piston front calipers and 410mm discs ensure confidence-inspiring braking performance from any speed.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox for expanded images -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox__backdrop"></div>
+        <img class="lightbox__image" id="lightbox-image" alt="Expanded view">
+        <button class="lightbox__close" id="lightbox-close" aria-label="Close image">×</button>
+    </div>
+
+    <div class="footer">
+        <p>Aston Martin - A website designed by Lucas</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
